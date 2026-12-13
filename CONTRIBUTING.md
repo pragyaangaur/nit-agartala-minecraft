@@ -104,7 +104,7 @@ You need these four things.
 Then get the code:
 
 ```bash
-git clone https://github.com/pragyaangaur/NIT-Agartala-Minecraft.git
+git clone https://github.com/pragyaangaur/nit-agartala-minecraft.git
 cd NIT-Agartala-Minecraft
 ```
 
